@@ -30,7 +30,7 @@ public class DecisionRunner {
 
             int choice = output.getDecision(prompt, choices.stream().map(n -> n.text()).toList());
 
-            output.divider();
+            output.clear();
 
             state.applyFlags(choices.get(choice).flags());
 

@@ -1,5 +1,6 @@
 package local.fleshtostone;
 
+import local.fleshtostone.OutputManager.ClearMode;
 import local.fleshtostone.schema.*;
 import java.util.List;
 import java.util.ArrayList;
@@ -10,25 +11,37 @@ public class App {
 
     public static void main(String[] args) {
         DecisionRepository repo = new DecisionRepository();
-        OutputManager output = new OutputManager();
+        OutputManager output;
         GameState state = new GameState();
 
-        Map<String, LocalStory> stories = repo.getLocalStories();
-        LocalStory story = stories.get(DEFAULT_STORY_NAME);
+        String clearConfig = args.length >= 1 ? args[0] : "clear";
+        String storyConfig = args.length >= 2 ? args[1] : "default";
 
-        if (args.length > 0 && args[0].equals("override")) {
+        // Output config
+        if (clearConfig.equals("divider")) {
+            output = new OutputManager(ClearMode.DIVIDER);
+        } else {
+            output = new OutputManager(ClearMode.CLEAR);
+        }
+
+        // Story config
+        Map<String, LocalStory> stories = repo.getLocalStories();
+        LocalStory story;
+        if (storyConfig.equals("pick")) {
             List<LocalStory> values = new ArrayList<>(stories.values());
             List<String> choices = values.stream().map(s -> s.name() + "\n\t" + s.desc()).toList();
 
             int choice = output.getDecision("Pick a story", choices);
 
             story = values.get(choice);
+        } else {
+            story = stories.get(DEFAULT_STORY_NAME);
         }
 
         repo.loadStory(story.path());
         DecisionRunner runner = new DecisionRunner(repo, output, state);
 
-        output.divider();
+        output.clear();
         runner.setCurrent(story.start());
         runner.traverseDecesisions();
 
