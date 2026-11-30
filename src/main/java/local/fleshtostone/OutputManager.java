@@ -10,7 +10,7 @@ public class OutputManager {
         scanner = new Scanner(System.in);
     }
 
-    private void divider() {
+    public void divider() {
         System.out.println("\n----------------------------------------\n");
     }
 
@@ -35,8 +35,6 @@ public class OutputManager {
             } catch (Exception e) {
             }
         }
-
-        divider();
 
         return input - 1;
     }

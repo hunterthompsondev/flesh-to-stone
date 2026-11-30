@@ -28,6 +28,7 @@ public class App {
         repo.loadStory(story.path());
         DecisionRunner runner = new DecisionRunner(repo, output, state);
 
+        output.divider();
         runner.setCurrent(story.start());
         runner.traverseDecesisions();
 
