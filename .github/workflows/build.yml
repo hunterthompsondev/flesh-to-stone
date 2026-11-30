@@ -1,0 +1,68 @@
+name: Build executables
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            name: linux-x64
+            binary: fleshtostone
+          - os: windows-latest
+            name: windows-x64
+            binary: fleshtostone.exe
+          - os: macos-latest # Apple Silicon
+            name: macos-arm64
+            binary: fleshtostone
+          - os: macos-15-intel # Intel Macs (check this runner label still exists)
+            name: macos-x64
+            binary: fleshtostone
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: graalvm/setup-graalvm@v1
+        with:
+          java-version: "21"
+          distribution: "graalvm"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build native image
+        run: mvn -B -Pnative clean package -DskipTests
+
+      - name: Package (keeps the executable bit)
+        shell: bash
+        run: |
+          mkdir dist
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            7z a dist/fleshtostone-${{ matrix.name }}.zip ./target/${{ matrix.binary }}
+          else
+            tar -czf dist/fleshtostone-${{ matrix.name }}.tar.gz -C target ${{ matrix.binary }}
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fleshtostone-${{ matrix.name }}
+          path: dist/*
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
