@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.Map;
 
 public class App {
-    public static final String DEFAULT_STORY_NAME = "Test story 1";
+    public static final String DEFAULT_STORY_NAME = "Flesh to Stone";
 
     public static void main(String[] args) {
         DecisionRepository repo = new DecisionRepository();
