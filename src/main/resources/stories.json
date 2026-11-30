@@ -1,0 +1,10 @@
+{
+    "stories": [
+        {
+            "name": "Test story 1",
+            "desc": "AI generated story to test funcionality",
+            "path": "test-story-1",
+            "start": "prison.start"
+        }
+    ]
+}
