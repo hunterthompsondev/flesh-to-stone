@@ -1,0 +1,113 @@
+{
+    "room": "armory",
+    "decisions": [
+        {
+            "id": "armory.start",
+            "text": "You walk down the dark tunnel and find an armory. You see a prisoner who looks to have gone crazy in the corner.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "armory.main"
+                }
+            ]
+        },
+        {
+            "id": "armory.main",
+            "text": "What will you do?",
+            "choices": [
+                {
+                    "text": "Recruit escaped prisoner",
+                    "required": [],
+                    "flags": ["lose"],
+                    "next": "armory.prisoner_recruit"
+                },
+                {
+                    "text": "Attack escaped prisoner",
+                    "required": ["weapon"],
+                    "flags": ["lose"],
+                    "next": "armory.prisoner_weapon_yes"
+                },
+                {
+                    "text": "Attack escaped prisoner",
+                    "required": ["!weapon"],
+                    "flags": ["lose"],
+                    "next": "armory.prisoner_weapon_no"
+                },
+                {
+                    "text": "Sneak by escaped prisoner",
+                    "required": [],
+                    "flags": [],
+                    "next": "fight.start"
+                },
+                {
+                    "text": "Choose weapon",
+                    "required": ["!weapon"],
+                    "flags": ["weapon"],
+                    "next": "armory.choose_weapon"
+                }
+            ]
+        },
+        {
+            "id": "armory.prisoner_recruit",
+            "text": "Before you even say a word, he thinks you are there to capture him and pulls out a sword...",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "armory.prisoner_weapon_no",
+            "text": "After your first punch, the prisoner pulls out a sword. Defenseless, you quickly lose the fight",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "armory.prisoner_weapon_yes",
+            "text": "You lunge at the prisoner with your weapon. The prisoner pulls out a sword and you begin fighting. The trolls quickly hear the commotion and both of you.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "armory.choose_weapon",
+            "text": "You see three weapons, you only have enough strength to carry one.",
+            "choices": [
+                {
+                    "text": "Sword",
+                    "required": [],
+                    "flags": ["sword"],
+                    "next": "armory.main"
+                },
+                {
+                    "text": "Mace",
+                    "required": [],
+                    "flags": ["mace"],
+                    "next": "armory.main"
+                },
+                {
+                    "text": "Shield",
+                    "required": [],
+                    "flags": ["shield"],
+                    "next": "armory.main"
+                }
+            ]
+        }
+    ]
+}

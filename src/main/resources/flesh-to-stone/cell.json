@@ -1,0 +1,113 @@
+{
+    "room": "cell",
+    "decisions": [
+        {
+            "id": "cell.start",
+            "text": "You find yourself trapped in a dark cage and can't see anything. You feel a lock on the door of the cage.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "cell.main"
+                }
+            ]
+        },
+        {
+            "id": "cell.main",
+            "text": "What will you do?",
+            "choices": [
+                {
+                    "text": "Break the lock",
+                    "required": ["!hurt"],
+                    "flags": ["hurt"],
+                    "next": "cell.hurt_hand"
+                },
+                {
+                    "text": "Squeeze through the bars",
+                    "required": [],
+                    "flags": ["lose"],
+                    "next": "cell.stuck"
+                },
+                {
+                    "text": "Feel around",
+                    "required": ["!bone"],
+                    "flags": ["bone"],
+                    "next": "cell.found_bone"
+                },
+                {
+                    "text": "Inspect lock",
+                    "required": ["!bone"],
+                    "flags": [],
+                    "next": "cell.inspect_fail"
+                },
+                {
+                    "text": "Inspect lock",
+                    "required": ["bone"],
+                    "flags": [],
+                    "next": "cell.inspect_success"
+                }
+            ]
+        },
+        {
+            "id": "cell.hurt_hand",
+            "text": "You thrust you hand at the lock as hard as you can, breaking your hand and leaving the lock intact.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "cell.main"
+                }
+            ]
+        },
+        {
+            "id": "cell.stuck",
+            "text": "Using all of your strength you strech the bars just enough to start making your way through. Halfway through you lose grip and the bars snap back leaving you stuck between the bars forever.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "cell.found_bone",
+            "text": "When feeling around, your hand gets pricked by a sharp bone. Maybe it can help.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "cell.main"
+                }
+            ]
+        },
+        {
+            "id": "cell.inspect_fail",
+            "text": "The lock looks old and worn, maybe something sharp can pick it.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "cell.main"
+                }
+            ]
+        },
+        {
+            "id": "cell.inspect_success",
+            "text": "Using the bone, you pick the lock and free yourself from the cage",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": "tunnel1.start"
+                }
+            ]
+        }
+    ]
+}

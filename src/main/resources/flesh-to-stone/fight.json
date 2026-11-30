@@ -1,0 +1,143 @@
+{
+    "room": "fight",
+    "decisions": [
+        {
+            "id": "fight.start",
+            "text": "The tunnel opens up to a vast room with tree roots covering the sides. You see a glint of light at the top. However, you find yourself face to face with a troll.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": "fight.main"
+                }
+            ]
+        },
+        {
+            "id": "fight.main",
+            "text": "What will you do?",
+            "choices": [
+                {
+                    "text": "Attack",
+                    "required": ["!weapon"],
+                    "flags": ["lose"],
+                    "next": "fight.weapon_no"
+                },
+                {
+                    "text": "Attack",
+                    "required": ["weapon"],
+                    "flags": ["lose"],
+                    "next": "fight.weapon_yes"
+                },
+                {
+                    "text": "Talk",
+                    "required": [],
+                    "flags": ["lose"],
+                    "next": "fight.talk"
+                },
+                {
+                    "text": "Climb roots",
+                    "required": ["hurt"],
+                    "flags": ["lose"],
+                    "next": "fight.climb_hurt_yes"
+                },
+                {
+                    "text": "Climb roots",
+                    "required": ["!hurt"],
+                    "flags": [],
+                    "next": "fight.climb_hurt_no"
+                }
+            ]
+        },
+        {
+            "id": "fight.weapon_no",
+            "text": "Without a wepaon you stand no chance. The troll swiftly ends the fight.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "fight.weapon_yes",
+            "text": "You begin the fight. You and the troll are evenly matched. The fight drags on until more trolls arrive. Outnumbered, you are recaptured.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "fight.talk",
+            "text": "You try to talk to the troll. You don't speak the same lanaguage so you get nowhere.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": "fight.main"
+                }
+            ]
+        },
+        {
+            "id": "fight.climb_hurt_yes",
+            "text": "You start to climb. However, your broken hand makes it hard to climb the roots quickly. The troll catches you and you are recaptured.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "fight.climb_hurt_no",
+            "text": "You start to climb. Halfway up, the ground starts to shake and the whole room collapses.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": ["shield"],
+                    "flags": ["win"],
+                    "next": "fight.collapse_shield_yes"
+                },
+                {
+                    "text": "Contine",
+                    "required": ["!shield"],
+                    "flags": ["lose"],
+                    "next": "fight.collapse_shield_no"
+                }
+            ]
+        },
+        {
+            "id": "fight.collapse_shield_yes",
+            "text": "The shield you have protects you from the falling ground. After hours of digging, you finally reach the surface and escape.",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "fight.collapse_shield_no",
+            "text": "The falling ground crushes you. If only you had something to protect yourself",
+            "choices": [
+                {
+                    "text": "Contine",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "room": "tunnel2",
+    "decisions": [
+        {
+            "id": "tunnel2.start",
+            "text": "You walk down the light tunnel and find yet another intersection. This time there are tree tunnels.",
+            "choices": [
+                {
+                    "text": "Go down left tunnel",
+                    "required": [],
+                    "flags": ["lost"],
+                    "next": "tunnel2.trap"
+                },
+                {
+                    "text": "Go down middle tunnel",
+                    "required": [],
+                    "flags": [],
+                    "next": "fight.start"
+                },
+                {
+                    "text": "Go down right tunnel",
+                    "required": [],
+                    "flags": ["lose"],
+                    "next": "tunnel2.lost"
+                }
+            ]
+        },
+        {
+            "id": "tunnel2.trap",
+            "text": "As you walk down the tunnel, the light begins to fade. Right before you turn around you kick a tripwire and the ground above gives way.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        },
+        {
+            "id": "tunnel2.lost",
+            "text": "You keep finding more and more intersections. As the hours pass, you find yourself deeper and deeper in the maze of tunnels and never find your way back out.",
+            "choices": [
+                {
+                    "text": "Continue",
+                    "required": [],
+                    "flags": [],
+                    "next": ""
+                }
+            ]
+        }
+    ]
+}

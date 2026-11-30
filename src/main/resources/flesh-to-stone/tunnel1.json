@@ -1,0 +1,23 @@
+{
+    "room": "tunnel1",
+    "decisions": [
+        {
+            "id": "tunnel1.start",
+            "text": "After crawling out of the cage, you see a dark and a light tunnel.",
+            "choices": [
+                {
+                    "text": "Go down light tunnel",
+                    "required": [],
+                    "flags": [],
+                    "next": "tunnel2.start"
+                },
+                {
+                    "text": "Go down dark tunnel",
+                    "required": [],
+                    "flags": [],
+                    "next": "armory.start"
+                }
+            ]
+        }
+    ]
+}
