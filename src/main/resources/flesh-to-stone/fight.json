@@ -129,7 +129,7 @@
         },
         {
             "id": "fight.collapse_shield_no",
-            "text": "The falling ground crushes you. If only you had something to protect yourself",
+            "text": "The falling ground crushes you. If only you had something to protect yourself.",
             "choices": [
                 {
                     "text": "Continue",

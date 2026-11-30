@@ -51,7 +51,7 @@
         },
         {
             "id": "cell.hurt_hand",
-            "text": "You thrust you hand at the lock as hard as you can, breaking your hand and leaving the lock intact.",
+            "text": "You thrust your hand at the lock as hard as you can, breaking your hand and leaving the lock intact.",
             "choices": [
                 {
                     "text": "Continue",
