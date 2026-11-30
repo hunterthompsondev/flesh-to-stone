@@ -13,7 +13,8 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.release>21</maven.compiler.release>
+    <native.maven.plugin.version>0.10.6</native.maven.plugin.version>
   </properties>
 
   <dependencyManagement>
@@ -127,4 +128,37 @@
       </plugin>
     </plugins>
   </build>
+
+  <profiles>
+  <profile>
+    <id>native</id>
+    <build>
+      <plugins>
+        <plugin>
+          <groupId>org.graalvm.buildtools</groupId>
+          <artifactId>native-maven-plugin</artifactId>
+          <version>${native.maven.plugin.version}</version>
+          <extensions>true</extensions>
+          <executions>
+            <execution>
+              <id>build-native</id>
+              <goals>
+                <goal>compile-no-fork</goal>
+              </goals>
+              <phase>package</phase>
+            </execution>
+          </executions>
+          <configuration>
+            <imageName>fleshtostone</imageName>
+            <mainClass>local.fleshtostone.App</mainClass>
+            <buildArgs>
+              <buildArg>--no-fallback</buildArg>
+              <buildArg>-H:IncludeResources=.*\.json$</buildArg>
+            </buildArgs>
+          </configuration>
+        </plugin>
+      </plugins>
+    </build>
+  </profile>
+</profiles>
 </project>

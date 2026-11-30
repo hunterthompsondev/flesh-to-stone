@@ -1,0 +1,21 @@
+{
+  "resources":{
+  "includes":[{
+    "pattern":"\\QMETA-INF/services/java.lang.System$LoggerFinder\\E"
+  }, {
+    "pattern":"\\Qstories.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/cellar.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/courtyard.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/files.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/guardroom.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/library.json\\E"
+  }, {
+    "pattern":"\\Qtest-story-1/prison.json\\E"
+  }]},
+  "bundles":[]
+}

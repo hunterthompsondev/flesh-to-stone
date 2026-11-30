@@ -1,0 +1,71 @@
+[
+{
+  "name":"[Ltools.jackson.databind.deser.Deserializers;"
+},
+{
+  "name":"[Ltools.jackson.databind.deser.KeyDeserializers;"
+},
+{
+  "name":"[Ltools.jackson.databind.deser.ValueInstantiators;"
+},
+{
+  "name":"[Ltools.jackson.databind.ser.Serializers;"
+},
+{
+  "name":"java.lang.Record",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.concurrent.atomic.AtomicReference",
+  "fields":[{"name":"value"}]
+},
+{
+  "name":"local.fleshtostone.schema.DecisionChoice",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.String","java.util.List","java.util.List","java.lang.String"] }]
+},
+{
+  "name":"local.fleshtostone.schema.DecisionFile",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.String","java.util.List"] }]
+},
+{
+  "name":"local.fleshtostone.schema.DecisionNode",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.String","java.lang.String","java.util.List"] }]
+},
+{
+  "name":"local.fleshtostone.schema.LocalStories",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.util.List"] }]
+},
+{
+  "name":"local.fleshtostone.schema.LocalStory",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.String","java.lang.String","java.lang.String","java.lang.String"] }]
+},
+{
+  "name":"local.fleshtostone.schema.LocalStoryFiles",
+  "allDeclaredFields":true,
+  "allRecordComponents":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.util.List"] }]
+}
+]
