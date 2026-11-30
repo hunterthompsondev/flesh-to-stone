@@ -6,7 +6,7 @@
             "text": "The tunnel opens up to a vast room with tree roots covering the sides. You see a glint of light at the top. However, you find yourself face to face with a troll.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": "fight.main"
@@ -54,7 +54,7 @@
             "text": "Without a wepaon you stand no chance. The troll swiftly ends the fight.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": ""
@@ -66,7 +66,7 @@
             "text": "You begin the fight. You and the troll are evenly matched. The fight drags on until more trolls arrive. Outnumbered, you are recaptured.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": ""
@@ -78,7 +78,7 @@
             "text": "You try to talk to the troll. You don't speak the same lanaguage so you get nowhere.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": "fight.main"
@@ -90,7 +90,7 @@
             "text": "You start to climb. However, your broken hand makes it hard to climb the roots quickly. The troll catches you and you are recaptured.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": ""
@@ -102,13 +102,13 @@
             "text": "You start to climb. Halfway up, the ground starts to shake and the whole room collapses.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": ["shield"],
                     "flags": ["win"],
                     "next": "fight.collapse_shield_yes"
                 },
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": ["!shield"],
                     "flags": ["lose"],
                     "next": "fight.collapse_shield_no"
@@ -120,7 +120,7 @@
             "text": "The shield you have protects you from the falling ground. After hours of digging, you finally reach the surface and escape.",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": ""
@@ -132,7 +132,7 @@
             "text": "The falling ground crushes you. If only you had something to protect yourself",
             "choices": [
                 {
-                    "text": "Contine",
+                    "text": "Continue",
                     "required": [],
                     "flags": [],
                     "next": ""
