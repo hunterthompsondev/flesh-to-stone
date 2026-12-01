@@ -3,6 +3,18 @@
   "includes":[{
     "pattern":"\\QMETA-INF/services/java.lang.System$LoggerFinder\\E"
   }, {
+    "pattern":"\\Qflesh-to-stone/armory.json\\E"
+  }, {
+    "pattern":"\\Qflesh-to-stone/cell.json\\E"
+  }, {
+    "pattern":"\\Qflesh-to-stone/fight.json\\E"
+  }, {
+    "pattern":"\\Qflesh-to-stone/files.json\\E"
+  }, {
+    "pattern":"\\Qflesh-to-stone/tunnel1.json\\E"
+  }, {
+    "pattern":"\\Qflesh-to-stone/tunnel2.json\\E"
+  }, {
     "pattern":"\\Qstories.json\\E"
   }, {
     "pattern":"\\Qtest-story-1/cellar.json\\E"
