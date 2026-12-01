@@ -8,10 +8,10 @@ You can either download the executable for your given operating system directly 
 NOTE: Linux, and Mac downloads must be unzipped first.
 | Platform | Link |
 | :--- | :--- |
-| Linux | [fleshtostone-linux-x64.tar.gz]() |
-| Windows | [fleshtostone-windows-x64.exe]() |
-| MacOS | [fleshtostone-macos-arm64.tar.gz]() |
-| MacOS (intel) | [fleshtostone-macos-x64.tar.gz]() |
+| Linux | [fleshtostone-linux-x64.tar.gz](https://github.com/hunterthompsondev/flesh-to-stone/releases/latest/download/fleshtostone-linux-x64.tar.gz) |
+| Windows | [fleshtostone-windows-x64.exe](https://github.com/hunterthompsondev/flesh-to-stone/releases/latest/download/fleshtostone-windows-x64.exe) |
+| MacOS | [fleshtostone-macos-arm64.tar.gz](https://github.com/hunterthompsondev/flesh-to-stone/releases/latest/download/fleshtostone-macos-arm64.tar.gz) |
+| MacOS (intel) | [fleshtostone-macos-x64.tar.gz](https://github.com/hunterthompsondev/flesh-to-stone/releases/latest/download/fleshtostone-macos-x64.tar.gz) |
 
 
 ## Building from source ##
